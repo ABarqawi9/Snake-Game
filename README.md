@@ -1,65 +1,52 @@
 # Snake Game
 
-## Table of Contents
-
-- [Description](#description)
-- [Features](#features)
-- [How to Play](#how-to-play)
-- [Customization](#customization)
-- [Future Enhancements](#future-enhancements)
-
-## Description
-
-Welcome to the Snake Game! This Python script brings back the classic Snake Game to life using Python and the Tkinter library. Enjoy controlling a snake, eating food, and growing while avoiding collisions with walls and yourself.
+The classic arcade game, built from scratch in Python with Tkinter. Guide the snake to the food, grow longer, and avoid hitting the walls or yourself.
 
 ## Features
 
-- **Game Controls**: Use the arrow keys (Up, Down, Left, Right) to control the snake's direction.
+- **Smooth keyboard controls** that prevent the snake from reversing into itself
+- **Live score** that updates each time you eat
+- **Collision detection** for the walls and the snake's own body
+- **Quick restart** by clicking the game board
+- **Visual feedback:** the snake picks up a gold segment whenever it eats
 
-- **Scoring**: Your score increases every time the snake eats food. Try to achieve the highest score possible.
+## Controls
 
-- **Collision Detection**: The game checks for collisions with the walls and the snake's own body. If a collision occurs, the game ends.
+| Input | Action |
+| --- | --- |
+| Left mouse click | Start or restart the game |
+| `W` | Up |
+| `A` | Left |
+| `S` | Down |
+| `D` | Right |
 
-- **Game Over**: When the game ends, it displays a "GAME OVER" message along with your final score.
+## Run it locally
 
-## How to Play
+You'll need Python 3 with Tkinter, which is included in most Python installations.
 
-1. Run the script using a Python interpreter.
+```bash
+git clone https://github.com/ABarqawi9/Snake-Game.git
+cd Snake-Game
+python snakeGame.py
+```
 
-2. Use the arrow keys to control the snake's direction and guide it to eat the food.
+## Customize it
 
-3. Aim to score as many points as you can before the game ends due to a collision.
+Change the constants at the top of `snakeGame.py` to adjust the game:
 
-4. The game ends when the snake collides with the walls or itself, and it displays your final score.
+| Setting | What it controls |
+| --- | --- |
+| `SPEED` | Delay between moves in milliseconds (lower is faster) |
+| `GAME_WIDTH`, `GAME_HEIGHT` | Size of the board |
+| `SPACE_SIZE` | Size of each grid square |
+| `SNAKE_COLOR`, `FOOD_COLOR`, `BACKGROUND_COLOR` | Colors |
 
-## Customization
+## Possible improvements
 
-You can customize the game by modifying the following constants in the `snake_game.py` script:
+- Save high scores between games
+- Add difficulty levels
+- Add sound effects and obstacles
 
-- `GAME_WIDTH` and `GAME_HEIGHT`: Adjust the size of the game window.
+## Author
 
-- `SPEED`: Control the game speed. Lower values make the game faster.
-
-- `SPACE_SIZE`: Set the size of each grid space in the game.
-
-- `SNAKE_COLOR` and `FOOD_COLOR`: Change the colors of the snake and the food.
-
-- `BACKGROUND_COLOR`: Modify the background color of the game.
-
-## Future Enhancements
-
-This is a basic implementation of the Snake game. Here are some ideas for future enhancements:
-
-1. **Levels**: Implement multiple levels with increasing difficulty.
-
-2. **High Scores**: Save and display high scores to encourage competition.
-
-3. **Power-Ups**: Add power-ups that affect gameplay.
-
-4. **Sound Effects**: Include sound effects for eating food, collisions, and other events.
-
-5. **Graphics**: Enhance the game with better graphics and animations.
-
-6. **Obstacles**: Introduce obstacles that the snake must navigate around.
-
-7. **Multiplayer**: Create a multiplayer version where multiple players can compete.
+**Abdelrahman Barqawi** · [GitHub](https://github.com/ABarqawi9)
