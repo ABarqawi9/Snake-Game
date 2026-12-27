@@ -22,13 +22,15 @@ The classic arcade game, built from scratch in Python with Tkinter. Guide the sn
 
 ## Run it locally
 
-You'll need Python 3 with Tkinter, which is included in most Python installations.
+You'll need **Python 3.11 or earlier** with Tkinter, which is included in most Python installations. The game doesn't support Python 3.12 or newer yet.
 
 ```bash
 git clone https://github.com/ABarqawi9/Snake-Game.git
 cd Snake-Game
-python snakeGame.py
+python3.11 snakeGame.py
 ```
+
+If you use a different version, replace `python3.11` with your own command. On Windows, use `py -3.11 snakeGame.py`.
 
 ## Customize it
 
@@ -43,6 +45,7 @@ Change the constants at the top of `snakeGame.py` to adjust the game:
 
 ## Possible improvements
 
+- Support Python 3.12 and newer
 - Save high scores between games
 - Add difficulty levels
 - Add sound effects and obstacles
